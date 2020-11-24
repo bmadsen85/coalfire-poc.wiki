@@ -116,7 +116,6 @@ Apply complete! Resources: 16 added, 0 changed, 0 destroyed.
 ```
 
 ---------
----------
 
 #### Helpful Links
 - https://stackoverflow.com/questions/51196693/terraform-how-to-create-multiple-aws-subnets-from-one-resource-block
