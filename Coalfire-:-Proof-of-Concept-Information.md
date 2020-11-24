@@ -17,11 +17,11 @@
 
 #### Terraform Setup
 - Install Terraform v.12 or above
-- Clone repo, and update `provider.tf` to match `profile` listed in `~/.aws/credentials/`
+- Clone repo, and update `provider.tf` to match what is listed in `~/.aws/credentials/`
 ```
 provider "aws" {
- region = var.region
- profile = "coalfire"
+  region = var.region
+  profile = "coalfire"
 }
 ```
 
