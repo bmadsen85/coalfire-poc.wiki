@@ -10,15 +10,24 @@
 #### AWS Setup
 - Log into AWS Console and create an [Access Key](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey)
 -  Install and configure latest [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html) release
-   -  Note: Added to `~/.aws/credentials` as `[default]`
+   -  Note: Added to `~/.aws/credentials` as `[default]` -- this can be change
 
 #### Github SSH Access
 - Configure [Github SSH Key](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh)
 
-#### Terraform Deployment
+#### Terraform Setup
 - Install Terraform v.12 or above
-- Clone repo, and update the following:
-  - provider.tf -- update aws profile to 
+- Clone repo, and update `provider.tf` to match profile listed in `~/.aws/credentials/`
+
+`provider "aws" {
+  region = var.region
+  profile = "coalfire"
+}`
+
+#### Terraform Deploy
+> Deployment is configured to deploy to the `us-west-2` region. Terraform code is mirrored to what was listed in the PoC requirements, no other changes other then `profile` are needed.
+
+- 
 
 #### Helpful Links
 - https://stackoverflow.com/questions/51196693/terraform-how-to-create-multiple-aws-subnets-from-one-resource-block
