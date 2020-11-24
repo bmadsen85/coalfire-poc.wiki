@@ -1,1 +1,19 @@
 ### Proof of Concept Information
+
+#### My Local Installation Setup
+- Install [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html): 
+- Install latest version of Terraform. [tfenv](https://github.com/tfutils/tfenv) is also helpful if you need multiple TF versions.
+- Configure Github SSH Key + Repo access
+- Create repo directory structure
+- Install and configure SourceTree to manage GIT via UI
+- Install PyCharm & configure Terraform plugin
+
+#### Helpful Links
+- https://stackoverflow.com/questions/51196693/terraform-how-to-create-multiple-aws-subnets-from-one-resource-block
+- https://medium.com/appgambit/terraform-aws-vpc-with-private-public-subnets-with-nat-4094ad2ab331
+- https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/key_pair
+- http://2ninjas1blog.com/terraform-assigning-an-aws-key-pair-to-your-ec2-instance-resource/
+- https://devops4solutions.medium.com/provisioning-ec2-key-pairs-with-terraform-2ecd587c91d
+- https://medium.com/@devopslearning/aws-iam-ec2-instance-role-using-terraform-fa2b21488536
+- https://hands-on.cloud/terraform-recipe-managing-aws-vpc-creating-public-subnet/
+
