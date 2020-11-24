@@ -10,7 +10,7 @@
 #### Setup
 - Log into AWS Console a create Access Key
   -  Configure AWS CLI to use these new keys
-    -  Optional: Once key is added to `~/.aws/credentials`it can be changed
+    -  Note: Key will be added to `~/.aws/credentials` as `[]default]`, feel free to change if you'd like
 - Clone repo, and update the following:
   - provider.tf -- update aws profile to 
 
