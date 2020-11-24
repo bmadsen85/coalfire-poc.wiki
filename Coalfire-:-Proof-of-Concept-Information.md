@@ -29,7 +29,7 @@ provider "aws" {
 #### Terraform Deploy
 > Deployment is configured for the `us-west-2` region, under the `coalfire` AWS CLI profile. Terraform code is mirrored to what was listed in the PoC requirements, no other changes other then `profile` are needed.
 
-Run the following from `/`
+Run the following from `/` on the `main` branch
 - `terraform init`
 - `terraform plan` [optional]
 - `terraform apply`
