@@ -114,6 +114,9 @@ module.base.aws_instance.redhat-private: Creation complete after 55s [id=i-06383
 Apply complete! Resources: 16 added, 0 changed, 0 destroyed.
 
 ```
+#### Terminal Screenshot
+![](https://github.com/bmadsen85/coalfire-poc/blob/main/screenshot/ec2-ssh-terminal.png)
+
 
 ---------
 
