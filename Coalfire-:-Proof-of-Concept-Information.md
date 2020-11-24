@@ -25,7 +25,7 @@ provider "aws" {
   profile = "coalfire"
 }
 ```
-- Optional: If a Key Pair is not already present, you will need to create and update the following `key_name` & `public_key` -- this is located in `main.tf`. Information on this can be found in the [HelpFul Links](https://github.com/bmadsen85/coalfire-poc/wiki/Coalfire-:-Proof-of-Concept-Information#helpful-links) below.
+- Optional: If a Key Pair is not already present, you will need to create and update the following: `key_name` & `public_key`. If a Key Pair is already present, simply enter `key_name` & remove the `public_rsa` entry. These entries are located in `main.tf`. Information and troubleshooting tips can be found in the [HelpFul Links](https://github.com/bmadsen85/coalfire-poc/wiki/Coalfire-:-Proof-of-Concept-Information#helpful-links) below.
 ```
 resource "aws_key_pair" "coalfire-poc-ec2" {
   key_name   = "coalfire-poc-ec2"
