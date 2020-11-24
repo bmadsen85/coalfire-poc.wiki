@@ -17,13 +17,13 @@
 
 #### Terraform Setup
 - Install Terraform v.12 or above
-- Clone repo, and update `provider.tf` to match profile listed in `~/.aws/credentials/`
-
->>> provider "aws" {
->>>  region = var.region
->>>  profile = "coalfire"
->>> }
-
+- Clone repo, and update `provider.tf` to match `profile` listed in `~/.aws/credentials/`
+```
+provider "aws" {
+ region = var.region
+ profile = "coalfire"
+}
+```
 
 #### Terraform Deploy
 > Deployment is configured to deploy to the `us-west-2` region. Terraform code is mirrored to what was listed in the PoC requirements, no other changes other then `profile` are needed.
