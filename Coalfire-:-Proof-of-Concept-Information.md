@@ -8,9 +8,9 @@
 - Install PyCharm & configure Terraform plugin
 
 #### AWS Setup
-- Log into AWS Console and create Access Key: https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey
-  -  Configure AWS CLI with new key: https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html
-      -  Note: Key will be added to `~/.aws/credentials` as `[default]`, this can be changed.
+- Log into AWS Console and create an [Access Key](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey)
+  -  Configure [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html)
+      -  Note: Key will be added to `~/.aws/credentials` as `[default]`
 - Clone repo, and update the following:
   - provider.tf -- update aws profile to 
 
