@@ -54,7 +54,7 @@ resource "aws_instance" "redhat-private" {
   key_name = "coalfire-poc-ec2"
 ```
 
-- This above `aws_key_pair` config is located at `./modules/base/main.tf`. Information and troubleshooting tips can be found in the [HelpFul Links](https://github.com/bmadsen85/coalfire-poc/wiki/Coalfire-:-Proof-of-Concept-Information#helpful-links) Section.
+- Above `aws_key_pair` config is located at `./modules/base/main.tf`. Information and troubleshooting tips can be found in the [HelpFul Links](https://github.com/bmadsen85/coalfire-poc/wiki/Coalfire-:-Proof-of-Concept-Information#helpful-links) Section.
 
 ---------
 
@@ -129,4 +129,6 @@ Apply complete! Resources: 16 added, 0 changed, 0 destroyed.
 - https://devops4solutions.medium.com/provisioning-ec2-key-pairs-with-terraform-2ecd587c91d
 - https://medium.com/@devopslearning/aws-iam-ec2-instance-role-using-terraform-fa2b21488536
 - https://hands-on.cloud/terraform-recipe-managing-aws-vpc-creating-public-subnet/
+- https://registry.terraform.io/modules/terraform-aws-modules/alb/aws/latest
+- https://medium.com/cognitoiq/terraform-and-aws-application-load-balancers-62a6f8592bcf
 
