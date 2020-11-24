@@ -7,6 +7,13 @@
 - Install and configure SourceTree to manage GIT via UI
 - Install PyCharm & configure Terraform plugin
 
+#### Setup
+- Log into AWS Console a create Access Key
+  -  Configure AWS CLI to use these new keys
+    -  Optional: Once key is added to `~/.aws/credentials`it can be changed
+- Clone repo, and update the following:
+  - provider.tf -- update aws profile to 
+
 #### Helpful Links
 - https://stackoverflow.com/questions/51196693/terraform-how-to-create-multiple-aws-subnets-from-one-resource-block
 - https://medium.com/appgambit/terraform-aws-vpc-with-private-public-subnets-with-nat-4094ad2ab331
