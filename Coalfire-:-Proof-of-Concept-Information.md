@@ -9,8 +9,11 @@
 
 #### AWS Setup
 - Log into AWS Console and create an [Access Key](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey)
--  Install and configure latest [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html) version
+-  Install and configure latest [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html) release
    -  Note: Added to `~/.aws/credentials` as `[default]`
+
+#### Github SSH Access
+- Configure [Github SSH Key](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh)
 
 #### Terraform Deployment
 - Install Terraform v.12 or above
