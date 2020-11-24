@@ -17,7 +17,7 @@
 - Configure [Github SSH Key](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh)
 
 #### Terraform Setup
-- Install Terraform v.12 or above
+- Install Terraform [v.12 or above](https://docs.brew.sh/Installation)
 - Clone repo, and update `provider.tf` to match what is listed in `~/.aws/credentials/`
 ```
 provider "aws" {
@@ -27,7 +27,7 @@ provider "aws" {
 ```
 
 #### Terraform Deploy
-> Deployment is configured for the `us-west-2` region. Terraform code is mirrored to what was listed in the PoC requirements, no other changes other then `profile` are needed.
+> Deployment is configured for the `us-west-2` region, under the `coalfire` AWS CLI profile. Terraform code is mirrored to what was listed in the PoC requirements, no other changes other then `profile` are needed.
 
 Run the following from `/`
 - `terraform init`
