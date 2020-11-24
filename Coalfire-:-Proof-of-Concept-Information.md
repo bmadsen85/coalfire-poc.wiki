@@ -8,13 +8,19 @@
 - Install and configure SourceTree to manage GIT via UI
 - Install PyCharm & configure Terraform plugin
 
+---------
+
 #### AWS Setup
 - Log into AWS Console and create an [Access Key](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey)
 -  Install and configure latest version of [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html)
    -  Note: profile saved to `~/.aws/credentials/` is automatically `[default]` -- this can be change
 
+---------
+
 #### Github SSH Access
 - Configure [Github SSH Key](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh)
+
+---------
 
 #### Terraform Setup
 - Install Terraform [v.12 or above](https://docs.brew.sh/Installation)
@@ -48,12 +54,9 @@ resource "aws_instance" "redhat-private" {
   key_name = "coalfire-poc-ec2"
 ```
 
+- This config is located at `./modules/base/main.tf`. Information and troubleshooting tips can be found in the [HelpFul Links](https://github.com/bmadsen85/coalfire-poc/wiki/Coalfire-:-Proof-of-Concept-Information#helpful-links) below.
 
-
- & . These entries are located in `main.tf`.
-  - Information and troubleshooting tips can be found in the [HelpFul Links](https://github.com/bmadsen85/coalfire-poc/wiki/Coalfire-:-Proof-of-Concept-Information#helpful-links) below.
-
-resource "aws_instance"
+---------
 
 #### Terraform Deploy
 > Deployment is configured for the `us-west-2` region, under the `coalfire` AWS CLI profile. Terraform code is mirrored to what was listed in the PoC requirements, no other changes other then `profile` and possible `aws_key_pair` are needed.
@@ -111,6 +114,9 @@ module.base.aws_instance.redhat-private: Creation complete after 55s [id=i-06383
 Apply complete! Resources: 16 added, 0 changed, 0 destroyed.
 
 ```
+
+---------
+---------
 
 #### Helpful Links
 - https://stackoverflow.com/questions/51196693/terraform-how-to-create-multiple-aws-subnets-from-one-resource-block
