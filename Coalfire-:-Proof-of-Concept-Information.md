@@ -34,7 +34,7 @@ resource "aws_key_pair" "coalfire-poc-ec2" {
 ```
 
 #### Terraform Deploy
-> Deployment is configured for the `us-west-2` region, under the `coalfire` AWS CLI profile. Terraform code is mirrored to what was listed in the PoC requirements, no other changes other then `profile` are needed.
+> Deployment is configured for the `us-west-2` region, under the `coalfire` AWS CLI profile. Terraform code is mirrored to what was listed in the PoC requirements, no other changes other then `profile` and possible `aws_key_pair` are needed.
 
 Run the following from `/` on the `main` branch
 - `terraform init`
