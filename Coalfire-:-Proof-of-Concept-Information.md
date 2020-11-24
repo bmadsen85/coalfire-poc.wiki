@@ -7,10 +7,10 @@
 - Install and configure SourceTree to manage GIT via UI
 - Install PyCharm & configure Terraform plugin
 
-#### Setup
+#### AWS Setup
 - Log into AWS Console a create Access Key
   -  Configure AWS CLI to use these new keys
-      -  Note: Key will be added to `~/.aws/credentials` as `[]default]`, feel free to change if you'd like
+      -  Note: Key will be added to `~/.aws/credentials` as `[default]`, this can be changed.
 - Clone repo, and update the following:
   - provider.tf -- update aws profile to 
 
