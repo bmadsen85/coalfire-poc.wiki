@@ -1,5 +1,5 @@
 
-#### My Local Installation Setup
+#### My Local Installation Steps + Setup
 - Install [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html): 
 - Install latest version of Terraform. [tfenv](https://github.com/tfutils/tfenv) is also helpful if you need multiple TF versions.
 - Configure Github SSH Key + Repo access
