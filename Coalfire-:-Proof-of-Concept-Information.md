@@ -115,7 +115,7 @@ Apply complete! Resources: 16 added, 0 changed, 0 destroyed.
 
 ```
 #### Terminal Screenshot
-![](https://github.com/bmadsen85/coalfire-poc/blob/main/screenshot/ec2-ssh-terminal.png)
+![](https://github.com/bmadsen85/coalfire-poc/blob/main/screenshot/terminal-screenshot.png)
 
 
 ---------
