@@ -24,7 +24,7 @@
 
 #### Terraform Setup
 - Install Terraform [v.12 or above](https://docs.brew.sh/Installation)
-- Clone repo: git@github.com:bmadsen85/coalfire-poc.git & update `provider.tf` to match what is listed in your `~/.aws/credentials/` file
+- Clone repo: `git@github.com:bmadsen85/coalfire-poc.git` & update `provider.tf` to match what is listed in your `~/.aws/credentials/` file
 ```
 provider "aws" {
   region = var.region
