@@ -13,7 +13,7 @@
 #### AWS Setup
 - Log into AWS Console and create an [Access Key](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey)
 -  Install and configure latest version of [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html)
-   -  Note: profile saved to `~/.aws/credentials/` is automatically `[default]` -- this can be change
+   -  Note: profile saved to `~/.aws/credentials/` is automatically labeled `[default]` -- this can be change
 
 ---------
 
