@@ -1,6 +1,7 @@
 
 #### My Local Installation Steps + Setup
 - Install [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
+- Install [Homebrew](https://docs.brew.sh/Installation)
 - Install latest version of Terraform. [tfenv](https://github.com/tfutils/tfenv) is also helpful if you need multiple TF versions.
 - Configure [Github SSH Key](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh)
 - Create repo directory structure
