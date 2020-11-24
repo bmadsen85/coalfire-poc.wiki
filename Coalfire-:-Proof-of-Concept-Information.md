@@ -34,6 +34,54 @@ Run the following from `/` on the `main` branch
 - `terraform plan` [optional]
 - `terraform apply`
 
+#### Output
+
+```
+module.base.aws_vpc.vpc: Creation complete after 6s [id=vpc-07645fb7417ea95da]
+module.base.aws_subnet.public_subnet[1]: Creating...
+module.base.aws_subnet.public_subnet[0]: Creating...
+module.base.aws_subnet.private_subnet[0]: Creating...
+module.base.aws_internet_gateway.ig: Creating...
+module.base.aws_route_table.private: Creating...
+module.base.aws_subnet.private_subnet[1]: Creating...
+module.base.aws_security_group.default: Creating...
+module.base.aws_route_table.public: Creating...
+module.base.aws_route_table.public: Creation complete after 1s [id=rtb-0bc661e283b9ae3df]
+module.base.aws_route_table.private: Creation complete after 1s [id=rtb-03e604c4ae2b73bcc]
+module.base.aws_subnet.private_subnet[1]: Creation complete after 1s [id=subnet-0541cde5ef77b3b61]
+module.base.aws_subnet.private_subnet[0]: Creation complete after 1s [id=subnet-0afdd813f1c98bf43]
+module.base.aws_route_table_association.private[1]: Creating...
+module.base.aws_route_table_association.private[0]: Creating...
+module.base.aws_instance.redhat-private: Creating...
+module.base.aws_subnet.public_subnet[0]: Creation complete after 1s [id=subnet-017d42e7721913c8d]
+module.base.aws_instance.redhat-public: Creating...
+module.base.aws_subnet.public_subnet[1]: Creation complete after 2s [id=subnet-0a0ed991640dc05cb]
+module.base.aws_route_table_association.public[0]: Creating...
+module.base.aws_route_table_association.public[1]: Creating...
+module.base.aws_route_table_association.private[1]: Creation complete after 1s [id=rtbassoc-042082f256a424083]
+module.base.aws_route_table_association.private[0]: Creation complete after 1s [id=rtbassoc-0dc60c7fe6c9b4d1c]
+module.base.aws_internet_gateway.ig: Creation complete after 2s [id=igw-088ef5266aa2c23e6]
+module.base.aws_route.public_internet_gateway: Creating...
+module.base.aws_route_table_association.public[1]: Creation complete after 0s [id=rtbassoc-0c036cee86f726fc4]
+module.base.aws_route_table_association.public[0]: Creation complete after 0s [id=rtbassoc-0c86b189a4b068486]
+module.base.aws_security_group.default: Creation complete after 5s [id=sg-0f5722608edb44826]
+module.base.aws_route.public_internet_gateway: Creation complete after 3s [id=r-rtb-0bc661e283b9ae3df1080289494]
+module.base.aws_instance.redhat-private: Still creating... [10s elapsed]
+module.base.aws_instance.redhat-public: Still creating... [10s elapsed]
+module.base.aws_instance.redhat-private: Still creating... [20s elapsed]
+module.base.aws_instance.redhat-public: Still creating... [20s elapsed]
+module.base.aws_instance.redhat-private: Still creating... [30s elapsed]
+module.base.aws_instance.redhat-public: Still creating... [30s elapsed]
+module.base.aws_instance.redhat-private: Still creating... [40s elapsed]
+module.base.aws_instance.redhat-public: Still creating... [40s elapsed]
+module.base.aws_instance.redhat-private: Still creating... [50s elapsed]
+module.base.aws_instance.redhat-public: Still creating... [50s elapsed]
+module.base.aws_instance.redhat-public: Creation complete after 55s [id=i-03eb73f4f56877d8b]
+module.base.aws_instance.redhat-private: Creation complete after 55s [id=i-0638309020024263c]
+
+Apply complete! Resources: 16 added, 0 changed, 0 destroyed.
+
+```
 
 #### Helpful Links
 - https://stackoverflow.com/questions/51196693/terraform-how-to-create-multiple-aws-subnets-from-one-resource-block
