@@ -6,7 +6,7 @@
 - Configure [Github SSH Key](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh)
 - Create repo directory structure
 - Install and configure SourceTree to manage GIT via UI
-- Install PyCharm & configure Terraform plugin
+- Install [PyCharm](https://www.jetbrains.com/pycharm/) & configure [Terraform](https://plugins.jetbrains.com/plugin/7808-hashicorp-terraform--hcl-language-support) plugin
 
 ---------
 
