@@ -54,7 +54,7 @@ resource "aws_instance" "redhat-private" {
   key_name = "coalfire-poc-ec2"
 ```
 
-- Above `aws_key_pair` config is located at `./modules/base/main.tf`. Information and troubleshooting tips can be found in the [HelpFul Links](https://github.com/bmadsen85/coalfire-poc/wiki/Coalfire-:-Proof-of-Concept-Information#helpful-links) Section.
+- Above `aws_key_pair` config is located at `./modules/base/main.tf`. Information and troubleshooting tips can be found in the HelpFul Links Section below.
 
 ---------
 
