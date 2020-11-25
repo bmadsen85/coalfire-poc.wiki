@@ -13,7 +13,7 @@
 #### AWS Setup
 - Log into AWS Console and create an [Access Key](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey)
 -  Install and configure latest version of [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html)
-   -  Note: profile saved to `~/.aws/credentials/` is automatically labeled `[default]` -- this can be change
+   -  Note: profile saved to `~/.aws/credentials/` is automatically labeled `[default]` -- this can be change.
 
 ---------
 
@@ -24,21 +24,21 @@
 
 #### Terraform Setup
 - Install [Terraform v.12 or above](https://www.terraform.io/downloads.html)
-- Clone repo: `git@github.com:bmadsen85/coalfire-poc.git` & update `provider.tf` to match what is listed in your `~/.aws/credentials/` file
+- Clone repo: `git@github.com:bmadsen85/coalfire-poc.git` & update `provider.tf` to match what is listed in your `~/.aws/credentials/` file:
 ```
 provider "aws" {
   region = var.region
   profile = "coalfire"
 }
 ```
-- If a Key Pair is **not** already present, you will need to create one and update the following
+- If a Key Pair is **not** already present, you will need to create one and update the following:
 ```
 resource "aws_key_pair" "coalfire-poc-ec2" {
   key_name   = "coalfire-poc-ec2"
   public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDPSrgPRWfzFfNRHaOd1KYWjJEmvCPR7JD7j0Sp8OhI+QMMupkUOwJRa6/92eCSCyZ8r2wfI7xHCmJ47Mq70SUYNwjKq3kUcNLtP8sDjm1v3U6k10mFiO6vmeLtm7wzm5Xdvo62iRq4Xw6XfXLkSzN0OYdZEO2dTfBr4McYaKd6XOTr80Cx73WjtURJ64kZdlZ74QYXR4G+t0WQ3jz/vU1LK2EQkP3bwsUMHiT1DrYRf3AN5dYRYyNGf0WUWnrlGxjXj5544D11q45RnN/7FYtwbL/aceeL7HRDdTRXdwmH8cG0fHi2TNCI73fWzE3EhQBCZDnsK9mRnwZKC3gZjIhB coalfire-poc-ec2"
 }
 ```
-- If a Key Pair is already present in the AWS account, and you have the PEM saved locally, simply remove the above resource and correct the `key_name` entries below to match the previously created key name
+- If a Key Pair is already present in the AWS account, and you have the PEM saved locally, simply remove the above resource and correct the `key_name` entries below to match the previously created key name:
 ```
 resource "aws_instance" "redhat-public" {
   ami = "ami-01e78c5619c5e68b4" /*--Red Hat Enterprise Linux version 8--*/
