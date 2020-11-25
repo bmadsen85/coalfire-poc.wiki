@@ -23,7 +23,7 @@
 ---------
 
 #### Terraform Setup
-- Install Terraform [v.12 or above](https://www.terraform.io/downloads.html)
+- Install [Terraform v.12 or above](https://www.terraform.io/downloads.html)
 - Clone repo: `git@github.com:bmadsen85/coalfire-poc.git` & update `provider.tf` to match what is listed in your `~/.aws/credentials/` file
 ```
 provider "aws" {
